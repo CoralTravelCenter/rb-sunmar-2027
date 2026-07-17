@@ -5,11 +5,13 @@ import {hostReactAppReady} from '../utils/utils.js';
 import './hotels.config.js';
 import {getEncryptedHotelSearch, getHotel} from './hotels.api.js';
 
+const HOTEL_ASSETS_URL =
+  'https://b2ccdn.sunmar.ru/content/landing-pages/rb-2027';
 const featureIcons = {
-  area: '/hotel-area.svg',
-  beds: '/hotel-beds.svg',
-  balcony: '/hotel-balcony.svg',
-  floors: '/hotel-floors.svg',
+  area: `${HOTEL_ASSETS_URL}/hotel-area.svg`,
+  beds: `${HOTEL_ASSETS_URL}/hotel-beds.svg`,
+  balcony: `${HOTEL_ASSETS_URL}/hotel-balcony.svg`,
+  floors: `${HOTEL_ASSETS_URL}/hotel-floors.svg`,
 };
 
 let instanceCount = 0;
