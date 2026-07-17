@@ -1,0 +1,195 @@
+<section class="sunmarino hotel-selection" id="hotel-selection" aria-labelledby="hotel-selection-title">
+    <h2 class="hotel-selection__title" id="hotel-selection-title">
+        Подобрали проверенные отели с отличными семейными номерами
+    </h2>
+
+    <div class="hotel-selection__tabs" role="tablist" aria-label="Категории отелей">
+        <sunmar-button class="hotel-selection__tab"
+                       id="hotel-selection-tab-turkey"
+                       type="neutral"
+                       role="tab"
+                       aria-selected="true"
+                       aria-controls="hotel-selection-panel-turkey"
+                       tabindex="0"
+                       data-hotel-selection-tab="turkey">
+            Турция
+        </sunmar-button>
+        <sunmar-button class="hotel-selection__tab"
+                       id="hotel-selection-tab-egypt"
+                       type="neutral"
+                       role="tab"
+                       aria-selected="false"
+                       aria-controls="hotel-selection-panel-egypt"
+                       tabindex="-1"
+                       data-hotel-selection-tab="egypt">
+            Египет
+        </sunmar-button>
+        <sunmar-button class="hotel-selection__tab"
+                       id="hotel-selection-tab-uae"
+                       type="neutral"
+                       role="tab"
+                       aria-selected="false"
+                       aria-controls="hotel-selection-panel-uae"
+                       tabindex="-1"
+                       data-hotel-selection-tab="uae">
+            ОАЭ
+        </sunmar-button>
+        <sunmar-button class="hotel-selection__tab"
+                       id="hotel-selection-tab-2-plus-2"
+                       type="neutral"
+                       role="tab"
+                       aria-selected="false"
+                       aria-controls="hotel-selection-panel-2-plus-2"
+                       tabindex="-1"
+                       data-hotel-selection-tab="2-plus-2">
+            2 + 2
+        </sunmar-button>
+        <sunmar-button class="hotel-selection__tab"
+                       id="hotel-selection-tab-family-club"
+                       type="neutral"
+                       role="tab"
+                       aria-selected="false"
+                       aria-controls="hotel-selection-panel-family-club"
+                       tabindex="-1"
+                       data-hotel-selection-tab="family-club">
+            Coral Family Club
+        </sunmar-button>
+    </div>
+
+    <div class="hotel-selection__content">
+        <div class="hotel-selection__panel hotel-selection__panel--active"
+             id="hotel-selection-panel-turkey"
+             role="tabpanel"
+             aria-labelledby="hotel-selection-tab-turkey"
+             aria-hidden="false"
+             data-hotel-selection-panel="turkey">
+            <script type="application/json" data-offre-vue>
+                {
+                    "options": {
+                        "chartersOnly": true,
+                        "groupBy": "countries",
+                        "nights": [
+                            6,
+                            7,
+                            8
+                        ],
+                        "timeframe": {
+                            "fixed": [
+                                "2026-07-26",
+                                "2026-10-31"
+                            ],
+                            "monthly": true
+                        },
+                        "sortBy": "price"
+                    },
+                    "hotels": [
+                        82010,
+                        947,
+                        12879,
+                        20518,
+                        4407,
+                        11051,
+                        4093,
+                        952,
+                        988,
+                        58628,
+                        11754,
+                        983
+                    ]
+                }
+            </script>
+        </div>
+        <div class="hotel-selection__panel"
+             id="hotel-selection-panel-egypt"
+             role="tabpanel"
+             aria-labelledby="hotel-selection-tab-egypt"
+             aria-hidden="true"
+             data-hotel-selection-panel="egypt">
+            <script type="application/json" data-offre-vue>
+                {
+                    "options": {
+                        "chartersOnly": true,
+                        "groupBy": "countries",
+                        "nights": [
+                            6,
+                            7,
+                            8
+                        ],
+                        "timeframe": {
+                            "fixed": [
+                                "2026-07-26",
+                                "2026-10-31"
+                            ],
+                            "monthly": true
+                        },
+                        "sortBy": "price"
+                    },
+                    "hotels": [
+                        50000,
+                        125,
+                        9965,
+                        10796,
+                        127,
+                        8387,
+                        78607,
+                        54272,
+                        3928,
+                        64951
+                    ]
+                }
+            </script>
+        </div>
+        <div class="hotel-selection__panel"
+             id="hotel-selection-panel-uae"
+             role="tabpanel"
+             aria-labelledby="hotel-selection-tab-uae"
+             aria-hidden="true"
+             data-hotel-selection-panel="uae">
+            <script type="application/json" data-offre-vue>
+                {
+                    "options": {
+                        "chartersOnly": true,
+                        "groupBy": "countries",
+                        "nights": [
+                            6,
+                            7,
+                            8
+                        ],
+                        "timeframe": {
+                            "fixed": [
+                                "2026-07-26",
+                                "2026-10-31"
+                            ],
+                            "monthly": true
+                        },
+                        "sortBy": "price"
+                    },
+                    "hotels": [
+                        35893,
+                        2039,
+                        50797,
+                        1043,
+                        9515,
+                        47063,
+                        25536,
+                        33294,
+                        9824,
+                        7559
+                    ]
+                }
+            </script>
+        </div>
+        <div class="hotel-selection__panel"
+             id="hotel-selection-panel-2-plus-2"
+             role="tabpanel"
+             aria-labelledby="hotel-selection-tab-2-plus-2"
+             aria-hidden="true"
+             data-hotel-selection-panel="2-plus-2"></div>
+        <div class="hotel-selection__panel"
+             id="hotel-selection-panel-family-club"
+             role="tabpanel"
+             aria-labelledby="hotel-selection-tab-family-club"
+             aria-hidden="true"
+             data-hotel-selection-panel="family-club"></div>
+    </div>
+</section>

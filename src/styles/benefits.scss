@@ -1,0 +1,83 @@
+@use "sass:map";
+
+$benefit-backgrounds: (
+  "prepayment": (image: "/icon-1.webp", size: min(30%, 200px)),
+  "discount": (image: "/icon-2.webp", size: min(23%, 200px)),
+  "flights": (image: "/icon-3.webp", size: min(28%, 200px))
+);
+
+$benefit-desktop-sizes: (
+  "prepayment": min(35%, 200px),
+  "discount": min(28%, 200px),
+  "flights": min(32%, 200px)
+);
+
+.benefits {
+  &__title {
+    margin: 0;
+    color: var(--Text-olor_Text_Dark, #000);
+    font-weight: 600;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    border-radius: var(--radius-border_Radius_Base, 16px);
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+
+    @media (min-width: 993px) {
+      min-height: 220px;
+    }
+  }
+
+  &__card-title {
+    margin: 0;
+    color: var(--Black, #232323);
+    font-weight: 600;
+  }
+
+  &__description {
+    width: 30ch;
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  @each $name, $background in $benefit-backgrounds {
+    &__item--#{$name} &__card {
+      background-color: #fff;
+      background-image: url(#{map.get($background, image)});
+      background-repeat: no-repeat;
+      background-position: right bottom;
+      background-size: map.get($background, size);
+    }
+  }
+}
+
+@media (min-width: 993px) {
+  .benefits__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .benefits {
+    @each $name, $size in $benefit-desktop-sizes {
+      &__item--#{$name} &__card {
+        background-size: $size;
+      }
+    }
+  }
+}

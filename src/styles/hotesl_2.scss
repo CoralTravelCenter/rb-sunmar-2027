@@ -1,0 +1,50 @@
+.hotel-selection {
+  &__title {
+    margin: 0;
+    color: #000;
+    font-weight: 600;
+  }
+
+  &__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  &__tab {
+    cursor: pointer;
+
+    &::part(control) {
+      width: 100%;
+      min-width: 126px;
+    }
+
+    &[data-hotel-selection-tab="family-club"]::part(control) {
+      min-width: 194px;
+    }
+
+    &[aria-selected="true"]::part(control) {
+      border-color: #0d2f65;
+      background: #0d2f65;
+      color: #fff;
+    }
+
+    &:focus-visible {
+      outline: 3px solid rgb(13 47 101 / 35%);
+      outline-offset: 3px;
+    }
+  }
+
+  &__panel {
+    display: none;
+
+    &--active {
+      display: block;
+    }
+  }
+}
+
+.offre-vue .controls {
+  display: none !important;
+}

@@ -1,0 +1,14 @@
+{
+  "assetsPrefix": "landing-pages/rb-2027",
+  "blocks": [
+    "kv",
+    "nav",
+    "text",
+    "benefits",
+    "bottom",
+    "cards",
+    "hotels",
+    "promos",
+    "hotesl_2"
+  ]
+}

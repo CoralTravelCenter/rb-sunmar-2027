@@ -1,0 +1,64 @@
+.kv__eyebrow {
+  background: #fff;
+  width: fit-content;
+  border-radius: 6px;
+  padding: 6px;
+  color: #000;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+
+  text-align: center;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.sunmarino:not(.kv) {
+  padding-block: 40px;
+  padding-inline: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.sunmarino h2 {
+  font-size: 32px;
+  line-height: 40px;
+  text-align: left;
+  margin: 0;
+}
+
+.sunmarino h3 {
+  font-size: 24px;
+  line-height: 34px;
+  margin: 0;
+}
+
+.row-outer-container:has(.sunmarino) {
+  background: #F3F9FF !important;
+}
+
+@media (min-width: 768px) {
+  .kv {
+    padding-top: 16px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+  .kv {
+    padding-inline: 16px;
+  }
+}
+
+@media (min-width: 993px) {
+  .sunmarino:not(.kv) {
+    padding-inline: 0;
+  }
+
+  .sunmarino h2 {
+    text-align: center;
+  }
+}

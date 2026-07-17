@@ -1,0 +1,9 @@
+import './kv.scss';
+import './nav.scss';
+import './text.scss';
+import './benefits.scss';
+import './bottom.scss';
+import './cards.scss';
+import './hotels.scss';
+import './promos.scss';
+import './hotesl_2.scss';

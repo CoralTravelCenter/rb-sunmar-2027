@@ -1,0 +1,110 @@
+$card-backgrounds: (
+        "space": "/card-1.webp",
+        "rhythm": "/card-2.webp",
+        "order": "/card-3.webp",
+        "beds": "/card-4.webp"
+);
+
+.cards {
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: 83 / 49;
+    overflow: hidden;
+    padding: 24px;
+    border-radius: var(--radius-border_Radius_Base, 20px);
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+
+    &::before,
+    &::after {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      content: "";
+      opacity: 0;
+      transition: opacity 600ms ease;
+    }
+
+    &::before {
+      inset: -20px;
+      background: inherit;
+      filter: blur(14px);
+      transform: scale(1.08);
+    }
+
+    &::after {
+      background: rgb(0 0 0 / 35%);
+    }
+  }
+
+  &__card-title {
+    position: relative;
+    z-index: 1;
+    max-width: 24ch;
+    margin: 0;
+    font-weight: 600;
+  }
+
+  &__description {
+    position: relative;
+    z-index: 1;
+    max-width: 70ch;
+    margin: 16px 0 0;
+    font-size: 16px;
+    line-height: 24px;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 450ms ease 150ms,
+    transform 450ms ease 150ms;
+  }
+
+  &__item.is-revealed {
+    .cards__card::before,
+    .cards__card::after,
+    .cards__description {
+      opacity: 1;
+    }
+
+    .cards__description {
+      transform: translateY(0);
+    }
+  }
+
+  @each $name, $image in $card-backgrounds {
+    &__item--#{$name} &__card {
+      background-image: linear-gradient(rgb(0 0 0 / 20%), rgb(0 0 0 / 20%)),
+      url(#{$image});
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .cards__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 993px) {
+  .cards__item:hover {
+    .cards__card::before,
+    .cards__card::after,
+    .cards__description {
+      opacity: 1;
+    }
+
+    .cards__description {
+      transform: translateY(0);
+    }
+  }
+}
