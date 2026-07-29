@@ -1,4 +1,7 @@
 import {hostReactAppReady} from '../utils/utils.js';
+import {sendMetricsBlock} from './metrics.js';
+
+sendMetricsBlock();
 
 export default async function hotesl_2(container = document) {
   await hostReactAppReady();

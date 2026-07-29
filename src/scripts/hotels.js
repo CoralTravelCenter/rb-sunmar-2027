@@ -4,6 +4,9 @@ import {distinctUntilChanged, switchMap} from 'rxjs/operators';
 import {hostReactAppReady} from '../utils/utils.js';
 import './hotels.config.js';
 import {getEncryptedHotelSearch, getHotel} from './hotels.api.js';
+import {sendMetricButton} from './metrics.js';
+
+sendMetricButton();
 
 const HOTEL_ASSETS_URL =
   'https://b2ccdn.sunmar.ru/content/landing-pages/rb-2027';
@@ -216,6 +219,9 @@ export default async function hotels(container = document) {
 
   list.id = panelId;
   list.setAttribute('role', 'tabpanel');
+
+  tabsRoot.innerHTML = '';
+
   hotelTabs.forEach((tab, index) => {
     tabsRoot.append(createTab(tab, index === 0, instanceId, panelId));
   });
